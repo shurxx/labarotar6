@@ -36,6 +36,22 @@ int main() {
 	} while (num <= b);
 	return 0;
 }
+#define PR(sum) (sum * 9/10)
+int main()
+{
+	SetConsoleCP(1251);
+	SetConsoleOutputCP(1251);
+	int sum;
+
+	printf("¬ведите сумму покупки: ");
+	scanf_s("%d", &sum);
+	if (sum >= 1000) {
+		printf("»тог: %d", PR(sum));
+	}
+	else {
+		printf("sum");
+	}return 0;
+}
 void main()
 {
 	SetConsoleCP(1251);
