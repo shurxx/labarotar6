@@ -18,6 +18,24 @@ int main() {
 	} while (num <= b);
 	return 0;
 }
+int main() {
+	SetConsoleCP(1251);
+	SetConsoleOutputCP(1251);
+	int a, b;
+	printf("¬ведите начало периода = \n");
+	scanf_s("%d", &a);
+	printf("¬ведите конец периода = \n");
+	scanf_s("%d", &b);
+
+
+	int num = a;
+	do {
+		if (IsLeapYear(num))
+			printf("%d\t", num);
+		num++;
+	} while (num <= b);
+	return 0;
+}
 void main()
 {
 	SetConsoleCP(1251);
